@@ -1,9 +1,10 @@
 const express = require('express');
 const multer = require('multer');
+let cors= require("cors");
 const stringSimilarity = require('string-similarity');
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 8000;
 
 // Middleware for parsing JSON bodies
 app.use(express.json());
