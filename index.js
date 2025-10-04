@@ -4,6 +4,7 @@ let cors= require("cors");
 const stringSimilarity = require('string-similarity');
 
 const app = express();
+app.use(cors());
 const port = process.env.PORT || 8000;
 
 // Middleware for parsing JSON bodies
